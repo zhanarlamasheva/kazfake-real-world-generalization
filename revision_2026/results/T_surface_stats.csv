@@ -1,0 +1,8 @@
+,core REAL,core FAKE,authentic REAL,authentic FAKE
+n,1053.0,1053.0,134.0,146.0
+words (median),257.0,399.0,44.0,27.5
+sentences (median),14.0,21.0,4.0,3.0
+"% with ""!""",3.5,3.5,0.0,65.8
+% with URL/@,14.2,14.2,0.0,0.0
+% with digits,89.9,89.7,59.0,47.3
+% 2nd-person address,10.6,10.6,0.0,11.0

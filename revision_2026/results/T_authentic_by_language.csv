@@ -1,0 +1,9 @@
+configuration,lang,n,macro-F1
+direct,kk,123,"32.0 ± 0.0 [27.6, 35.9]"
+direct,ru,157,"34.0 ± 1.9 [30.0, 37.5]"
+direct_masked,kk,123,"32.0 ± 0.0 [27.6, 35.9]"
+direct_masked,ru,157,"34.0 ± 1.3 [29.9, 37.6]"
+pipeline,kk,123,"32.0 ± 0.0 [27.6, 35.9]"
+pipeline,ru,157,"39.6 ± 6.5 [35.0, 44.1]"
+multitask,kk,123,"49.7 ± 13.1 [43.5, 55.5]"
+multitask,ru,157,"51.2 ± 15.8 [45.8, 56.4]"

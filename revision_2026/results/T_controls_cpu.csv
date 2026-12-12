@@ -1,0 +1,7 @@
+model,in-domain,authentic,"predicted FAKE on authentic, %"
+"TF-IDF, random split",99.7,32.4,0.0
+"TF-IDF, group split by REAL-FAKE pair",100.0,32.4,0.0
+Length and punctuation features only,79.7,34.6,1.1
+Text length only,67.4,33.1,0.4
+"TF-IDF, first 40 words",99.7,32.4,0.0
+"TF-IDF, punctuation, digits and case removed",99.7,32.4,0.0

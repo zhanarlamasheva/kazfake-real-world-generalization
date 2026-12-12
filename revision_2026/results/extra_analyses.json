@@ -1,0 +1,115 @@
+{
+ "extra": {
+  "always REAL": {
+   "test": 0.3333333333333333,
+   "authentic": 0.32367149758454106
+  },
+  "always FAKE": {
+   "test": 0.3333333333333333,
+   "authentic": 0.3427230046948357
+  },
+  "TF-IDF word+char + LR": {
+   "test": 0.9968354113464524,
+   "test_ci": [
+    0.9904256930768065,
+    1.0
+   ],
+   "test_fake_rate": 0.49683544303797467,
+   "authentic": 0.32367149758454106,
+   "authentic_ci": [
+    0.2964824120603015,
+    0.3488372093023256
+   ],
+   "authentic_fake_rate": 0.0
+  },
+  "top_fake": [
+   "tfidfvectorizer-1__пересказах",
+   "tfidfvectorizer-1__официальных",
+   "tfidfvectorizer-1__регионе",
+   "tfidfvectorizer-1__но",
+   "tfidfvectorizer-1__пересказах они",
+   "tfidfvectorizer-1__они превращаются",
+   "tfidfvectorizer-1__превращаются",
+   "tfidfvectorizer-1__интерпретации",
+   "tfidfvectorizer-1__официальные",
+   "tfidfvectorizer-1__однако",
+   "tfidfvectorizer-1__неофициальных пересказах",
+   "tfidfvectorizer-1__неофициальных",
+   "tfidfvectorizer-1__они",
+   "tfidfvectorizer-2__ициал",
+   "tfidfvectorizer-2__офици",
+   "tfidfvectorizer-2__фициа",
+   "tfidfvectorizer-2__офиц",
+   "tfidfvectorizer-1__по умолчанию",
+   "tfidfvectorizer-1__умолчанию",
+   "tfidfvectorizer-1__публикациях",
+   "tfidfvectorizer-1__обычно",
+   "tfidfvectorizer-1__появляются",
+   "tfidfvectorizer-1__сервисов",
+   "tfidfvectorizer-1__как",
+   "tfidfvectorizer-1__обсуждение"
+  ],
+  "top_real": [
+   "tfidfvectorizer-2__ст",
+   "tfidfvectorizer-1__развития",
+   "tfidfvectorizer-1__аэрокосмической промышленности",
+   "tfidfvectorizer-1__цифрового развития",
+   "tfidfvectorizer-1__аэрокосмической",
+   "tfidfvectorizer-1__отметил что",
+   "tfidfvectorizer-2__ра",
+   "tfidfvectorizer-2__и ",
+   "tfidfvectorizer-1__цифрового",
+   "tfidfvectorizer-1__инноваций аэрокосмической",
+   "tfidfvectorizer-1__развития инноваций",
+   "tfidfvectorizer-1__промышленности",
+   "tfidfvectorizer-1__инноваций",
+   "tfidfvectorizer-2__ан",
+   "tfidfvectorizer-2__ств",
+   "tfidfvectorizer-2__ м",
+   "tfidfvectorizer-2__а ",
+   "tfidfvectorizer-2__те",
+   "tfidfvectorizer-2__но",
+   "tfidfvectorizer-2__ов",
+   "tfidfvectorizer-2__го",
+   "tfidfvectorizer-2__ко",
+   "tfidfvectorizer-2__й ",
+   "tfidfvectorizer-2__та",
+   "tfidfvectorizer-2__ро"
+  ]
+ },
+ "per_seed": {
+  "direct": {
+   "1": 33.9,
+   "2": 32.4,
+   "3": 32.4,
+   "4": 34.6,
+   "5": 32.4
+  },
+  "pipeline": {
+   "1": 36.1,
+   "2": 33.1,
+   "3": 40.9,
+   "4": 39.6,
+   "5": 32.4
+  },
+  "multitask": {
+   "1": 35.3,
+   "2": 51.4,
+   "3": 58.9,
+   "4": 47.9,
+   "5": 62.3
+  },
+  "direct_train_kk": {
+   "1": 78.3,
+   "2": 88.9,
+   "3": 32.4,
+   "4": 57.9,
+   "5": 79.3,
+   "6": 33.1,
+   "7": 33.5,
+   "8": 48.2,
+   "9": 35.2,
+   "10": 82.6
+  }
+ }
+}

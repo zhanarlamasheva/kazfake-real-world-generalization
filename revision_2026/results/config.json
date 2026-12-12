@@ -1,0 +1,33 @@
+{
+  "models": [
+    "xlm-roberta-base",
+    "bert-base-multilingual-cased",
+    "microsoft/mdeberta-v3-base"
+  ],
+  "main_model": "microsoft/mdeberta-v3-base",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "epochs": 4,
+  "lr": 2e-05,
+  "batch_size": 16,
+  "max_len": 256,
+  "warmup_ratio": 0.1,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "early_stopping_patience": 2,
+  "split": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "split_seed": 42,
+  "n_boot": 10000,
+  "alpha": 0.05,
+  "run_llm_preannotation": false,
+  "github": "https://raw.githubusercontent.com/Anargul-Aimuratovna/news-veracity-corpus/main/data/"
+}

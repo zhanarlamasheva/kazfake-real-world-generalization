@@ -1,0 +1,9 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.27.1",
+  "sklearn": "1.10.0",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1",
+  "gpu": "Tesla T4"
+}

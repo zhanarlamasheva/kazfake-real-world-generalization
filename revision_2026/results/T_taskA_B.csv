@@ -1,0 +1,6 @@
+exp,head,eval,n,macro-F1,MAE,spearman
+taskA,src_type,test,316,"63.7 ± 0.1 [62.4, 64.8]",,
+taskA,credibility,test,316,"63.6 ± 0.1 [62.4, 64.7]",0.085,0.961
+taskA_nominal,src_type,test,316,"63.7 ± 0.1 [62.4, 64.8]",,
+multitask,src_type,test,316,"63.6 ± 0.1 [62.3, 64.7]",,
+multitask,credibility,test,316,"63.6 ± 0.1 [62.3, 64.7]",0.085,0.961

@@ -1,0 +1,15 @@
+{
+ "pairs": {
+  "n_pairs": 1053,
+  "real_opening_inside_fake": 711,
+  "frame_words_median": 63.0,
+  "cos_pair_median": 0.9400831126518397,
+  "cos_random_median": 0.1256460619446332,
+  "pairs_split_across_sets": 0.452991452991453
+ },
+ "reveal": {
+  "fake_with_debunk_words": 35,
+  "real_with_debunk_words": 0
+ },
+ "lang_detection_accuracy_authentic": 1.0
+}

@@ -1,0 +1,4 @@
+model,in-domain macro-F1,authentic macro-F1,gap (points)
+xlm-roberta-base,"99.7 ± 0.1 [99.2, 100.0]","47.2 ± 14.1 [43.6, 50.8]",52.5
+bert-base-multilingual-cased,"99.7 ± 0.0 [99.0, 100.0]","37.7 ± 3.2 [33.7, 41.8]",62.0
+microsoft/mdeberta-v3-base,"99.7 ± 0.0 [99.0, 100.0]","33.1 ± 1.1 [30.3, 35.7]",66.6

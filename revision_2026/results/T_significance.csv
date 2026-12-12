@@ -1,0 +1,8 @@
+comparison,eval,ΔF1,CI,p_boot,mcnemar_b/c,p_mcnemar,p_boot_holm,p_mcnemar_holm
+direct_masked vs direct,test,0.0,"[0.0, 0.0]",1.0,0/0,1.0,1.0,1.0
+direct_masked vs direct,authentic,0.0,"[-0.4, 0.4]",1.0,0/0,1.0,1.0,1.0
+pipeline vs direct,test,0.0,"[0.0, 0.0]",1.0,0/0,1.0,1.0,1.0
+pipeline vs direct,authentic,3.3,"[1.7, 5.0]",0.0001,0/2,0.5,0.0007,1.0
+multitask vs direct,test,0.1,"[0.0, 0.2]",0.7344,0/0,1.0,1.0,1.0
+multitask vs direct,authentic,18.0,"[15.0, 20.9]",0.0001,0/21,9.5367431640625e-07,0.0007,6.67572021484375e-06
+gold vs direct,test,0.0,"[0.0, 0.0]",1.0,0/0,1.0,1.0,1.0
