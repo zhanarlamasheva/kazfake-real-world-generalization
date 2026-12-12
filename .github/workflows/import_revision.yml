@@ -1,0 +1,27 @@
+name: import revision_2026
+on:
+  push:
+    paths:
+      - '.github/workflows/import_revision.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download, verify and unpack
+        run: |
+          curl -sSL -o rev.zip "https://drive.usercontent.google.com/download?id=1h1zvCr7PqXR8ZlQEs0OZPgE2ROjaBzgR&export=download&confirm=t"
+          echo "d98fff69fc24b291368a615744be78fc2236437c7097528e15cd1c7ae780e1de  rev.zip" | sha256sum -c -
+          unzip -o rev.zip
+          rm rev.zip
+          find revision_2026 -type f | sort
+      - name: Commit
+        run: |
+          git config user.name "zhanarlamasheva"
+          git config user.email "zhanarlamasheva@users.noreply.github.com"
+          git add revision_2026
+          git commit -m "Add revision_2026: notebook, predictions, splits, result tables and figures"
+          git push
